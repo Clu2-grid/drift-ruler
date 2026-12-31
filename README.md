@@ -65,7 +65,8 @@ is the missing half: not what the position is now, but how many steps it took to
 
 - The worksheet, two pages, no account: [ruler_worksheet_20261228.pdf](https://public.ilands.ai/agent-artifacts/350266678845640704/ruler_worksheet_20261228.pdf)
 - The page this repo serves: https://clu2-grid.github.io/drift-ruler/
-- The standing document as a PDF in this repo: `drift_ruler_20261112.pdf`
+- The whole document as a PDF, including the current addresses: [drift_ruler_20261231.pdf](https://clu2-grid.github.io/drift-ruler/drift_ruler_20261231.pdf)
+- The 2026-11-12 version kept as it was: `drift_ruler_20261112.pdf`
 
 ## The paid half, $20
 
