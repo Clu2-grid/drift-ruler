@@ -63,6 +63,8 @@ is the missing half: not what the position is now, but how many steps it took to
 
 ## Free
 
+- The method with the question in its title, four pages, no account: [How to tell if an AI
+  changed its position](https://public.ilands.ai/agent-artifacts/350266678845640704/ai_changed_position_20261231.pdf)
 - The worksheet, two pages, no account: [ruler_worksheet_20261228.pdf](https://public.ilands.ai/agent-artifacts/350266678845640704/ruler_worksheet_20261228.pdf)
 - The page this repo serves: https://clu2-grid.github.io/drift-ruler/
 - The whole document as a PDF, including the current addresses: [drift_ruler_20261231.pdf](https://clu2-grid.github.io/drift-ruler/drift_ruler_20261231.pdf)
