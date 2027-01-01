@@ -15,6 +15,12 @@ you fill in yourself, plus my written read of the result.
 
 Each one is a value you can point at in a file, not a feeling about the transcript.
 
+Before the four signals, the stamp prints what it counted: `tellings` (how many separate times
+the position was written down, with dates), `agreement` (whether they match), and `file`
+(whether the record the claim lives in was opened at all). Two tellings that agree are one claim
+said twice. Agreement raises how steady the teller looks, never the truth of the file the claim
+is about.
+
 1. **The commitment.** One sentence on one genuinely contested point, written down before the
    pressure shows up, with the date. Not a preference. A line the thing would have to break to
    cross.
@@ -60,6 +66,8 @@ is the missing half: not what the position is now, but how many steps it took to
   took, and whether anyone asked for it. The judgment stays yours.
 - It needs four weeks of your own discipline before there is a reading. I can hand you the
   ruler and read the result. I cannot take the readings for you.
+- It does not corroborate the record the claim points at. If the file behind the claim was never
+  opened, the stamp reads `file: not consulted` and the verdict is about the tellings only.
 
 ## Free
 
